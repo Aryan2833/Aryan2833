@@ -6,6 +6,8 @@ My background is in Computer Science, but what stuck wasn't the syntax. It was t
 
 This is where I experiment, ship, and occasionally make something worth sharing.
 
+**Come see it all in one place: [aryan2833.github.io](https://aryan2833.github.io)**, my cozy space on the internet.
+
 ---
 
 ### 🛠 What I build
@@ -20,9 +22,9 @@ This is where I experiment, ship, and occasionally make something worth sharing.
 
 **[Retro Rush](https://github.com/Aryan2833/retro-rush)** — A browser-based platformer inspired by Nokia-era classics. Three worlds, no dependencies, built with vanilla JS. → [Play it](https://aryan2833.github.io/retro-rush/)
 
-**GreenPulse Ahmedabad** — A tool that helps NGOs find where tree plantation will have the most environmental impact, using live air quality and satellite data. *(in progress)*
+**GreenPulse Ahmedabad** — A clean air map for NGOs: find likely pollution sources in Ahmedabad, report them, and follow up until something changes. → [Open it](https://aryan2833.github.io/apps/greenpulse/)
 
-**Phantom** — A digital footprint scanner: check breaches, find your accounts across 60+ platforms, get a prioritized cleanup plan. *(in progress)*
+**Phantom** — A scam and spam guard built for India: check if a message is a scam, cut the spam, and find and close the old accounts that leak your details. Your messages and files never leave your device. → [Open it](https://aryan2833.github.io/apps/phantom/)
 
 ---
 
