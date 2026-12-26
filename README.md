@@ -22,7 +22,7 @@ This is where I experiment, ship, and occasionally make something worth sharing.
 
 **[Retro Rush](https://github.com/Aryan2833/retro-rush)** — A browser-based platformer inspired by Nokia-era classics. Three worlds, no dependencies, built with vanilla JS. → [Play it](https://aryan2833.github.io/retro-rush/)
 
-**GreenPulse Ahmedabad** — A clean air map for NGOs: find likely pollution sources in Ahmedabad, report them, and follow up until something changes. → [Open it](https://aryan2833.github.io/apps/greenpulse/)
+**[GreenPulse Ahmedabad](https://github.com/Aryan2833/greenpulse)** — A clean air map for NGOs: find likely pollution sources in Ahmedabad, report them, and follow up until something changes. → [Open it](https://aryan2833.github.io/apps/greenpulse/)
 
 **Phantom** — A scam and spam guard built for India: check if a message is a scam, cut the spam, and find and close the old accounts that leak your details. Your messages and files never leave your device. → [Open it](https://aryan2833.github.io/apps/phantom/)
 
