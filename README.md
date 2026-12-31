@@ -34,7 +34,7 @@ Big topics, explained without the boring way. Free, and they open in your browse
 
 ### 💼 At work
 
-I'm Operations Manager at [Global Services](https://www.servicesglobal.in), our family business in manpower, payroll and compliance. I build the tools that connect my computer science background to that work. Both are private, but you can [see how they work](https://aryan2833.github.io/#hr).
+I'm Operations Manager at [Global Services](https://www.servicesglobal.in), our family business in manpower, payroll and compliance. My computer science background is the bridge: I build tools that make the work more systemized and streamlined. These two are private, but you can [see how they work](https://aryan2833.github.io/#hr).
 
 - **UPS**: bills and attendance go in. Wage registers, bank files, and PF and ESIC files come out.
 - **Data Desk**: supervisors add new workers from their phone, and the office gets one clean list.
