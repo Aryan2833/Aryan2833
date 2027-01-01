@@ -15,8 +15,8 @@ My background is in Computer Science, but what stuck wasn't the syntax. It was t
 
 ### 📌 Projects
 
-- **[GreenPulse Ahmedabad](https://aryan2833.github.io/apps/greenpulse/)**: a clean air map for NGOs. Find likely pollution sources in Ahmedabad, write the complaint and follow it up. Works in English and Gujarati. ([Code](https://github.com/Aryan2833/greenpulse))
-- **[Phantom](https://aryan2833.github.io/apps/phantom/)**: got a strange message or call? Check it in English, Hindi or Gujarati, see what to do if you already paid, and close the old accounts that leak your details. What you paste stays on your device.
+- **[GreenPulse Ahmedabad](https://aryan2833.github.io/apps/greenpulse/)**: a clean air map for NGOs. Find likely pollution sources in Ahmedabad, write the complaint with photos, and follow it up until it is really fixed. Works in English and Gujarati. ([Code](https://github.com/Aryan2833/greenpulse))
+- **[Phantom](https://aryan2833.github.io/apps/phantom/)**: got a strange message or call? Check it, or a screenshot of it, in English, Hindi or Gujarati, see what to do if you already paid, and close the old accounts that leak your details. What you paste stays on your device.
 - **[Mess to system](https://aryan2833.github.io/apps/mess-to-system/)**: write how the work really happens, and get back who does what, by when, and what nobody has decided yet.
 - **[Terrace tonight](https://aryan2833.github.io/apps/terrace-tonight/)**: pick your city and find out when to go up to the terrace, which way to face and what's worth seeing in the sky.
 - **[Retro Rush](https://aryan2833.github.io/retro-rush/)**: a browser platformer inspired by Nokia-era classics. Three worlds, 18 stages, no dependencies. On a phone, [play it here](https://aryan2833.github.io/#games). ([Code](https://github.com/Aryan2833/retro-rush))
